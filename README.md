@@ -2,7 +2,7 @@
 
 My personal site. Instead of scrolling through a resume, you choose what you're looking for and a timeline shows the work that answers it.
 
-**Live site:** https://nievesrl21.github.io
+**Live site:** https://nievesrl21.github.io/Nieves-Romano-Portfolio/
 
 ## Why I made it
 
@@ -12,7 +12,7 @@ A resume lists everything in the same order for everyone. A founder looking for 
 
 - **Pick a need.** Options include Chief of Staff and BizOps, growth strategy, and AI and product building. The matching roles and projects open with one line each, and the rest shrink into the background.
 - **Or browse the full timeline.** Work, projects and studies since 2014. Select any line to see more.
-- **Share a view.** Every option has its own link, for example [`#bizops`](https://nievesrl21.github.io/#bizops) or [`#ai`](https://nievesrl21.github.io/#ai).
+- **Share a view.** Every option has its own link, for example [`#bizops`](https://nievesrl21.github.io/Nieves-Romano-Portfolio/#bizops) or [`#ai`](https://nievesrl21.github.io/Nieves-Romano-Portfolio/#ai).
 - **Get in touch.** The email button changes to match what you picked.
 
 ## How I built it
