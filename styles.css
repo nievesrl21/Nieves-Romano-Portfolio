@@ -72,8 +72,8 @@ a:hover { color: var(--blue); }
 
 .panel { display: grid; grid-template-rows: 1fr; transition: grid-template-rows .38s var(--ease); }
 .panel-in { overflow: hidden; min-height: 0; }
-.line { padding: 0 calc(100% - (var(--s) - var(--from)) / var(--span) * 100% + 14px) 18px 0; text-align: right; text-wrap: balance; }
-[data-side="right"] .line { padding: 0 0 18px calc((var(--e) - var(--from)) / var(--span) * 100% + 14px); text-align: left; }
+.line { padding: 0 calc(100% - (var(--s) - var(--from)) / var(--span) * 100% + 14px) 10px 0; text-align: right; text-wrap: balance; }
+[data-side="right"] .line { padding: 0 0 10px calc((var(--e) - var(--from)) / var(--span) * 100% + 14px); text-align: left; }
 .line + .line { display: none; }
 .line a { margin-left: 8px; color: var(--blue); }
 .links { display: flex; flex-wrap: wrap; gap: 6px 22px; }
