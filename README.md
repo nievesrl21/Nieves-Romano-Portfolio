@@ -10,8 +10,8 @@ A resume lists everything in the same order for everyone. A founder looking for 
 
 ## How it works
 
-- **Pick a need.** Options include Chief of Staff and BizOps, growth strategy, and AI and product building. The matching roles and projects open with one line each, and the rest shrink into the background.
-- **Or browse the full timeline.** Work, projects and studies since 2014. Select any line to see more.
+- **Pick a need.** Options include Chief of Staff and BizOps, growth strategy, and AI and product building. The matching roles and projects close in around the one in focus, and the rest step out of the timeline.
+- **Or browse the full timeline.** Work, projects and studies since 2014. Drag, swipe, use the arrow keys or select a bar to move through it.
 - **Share a view.** Every option has its own link, for example [`#bizops`](https://nievesrl21.github.io/Nieves-Romano-Portfolio/#bizops) or [`#ai`](https://nievesrl21.github.io/Nieves-Romano-Portfolio/#ai).
 - **Get in touch.** The email button changes to match what you picked.
 
@@ -20,6 +20,7 @@ A resume lists everything in the same order for everyone. A founder looking for 
 - Plain HTML, CSS and JavaScript, with no frameworks and nothing to install
 - Works on phones and with a keyboard, and respects reduced-motion settings
 - Built with [Claude Code](https://claude.com/claude-code) over several rounds of feedback on the copy, layout and navigation
+- The project images are screenshots of the live sites
 - Hosted on GitHub Pages
 
 To run it on your own computer, download the repo and open `index.html` in a browser.

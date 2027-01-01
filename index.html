@@ -12,32 +12,41 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M14 7h14v4H14zM8 14h12v4H8zM4 21h10v4H4z' fill='%232f5d8a'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&family=Outfit:wght@300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.className = 'js';</script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#ask">Skip to my work</a>
 
-  <header class="top wrap">
-    <a class="top-name" href="#all">Nieves Romano</a>
-    <nav aria-label="Main">
-      <a href="#about">About</a>
-      <a href="assets/nieves-romano-resume.pdf" target="_blank" rel="noopener">Resume</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+  <main class="page" id="main">
+    <header class="top">
+      <a class="top-name" href="#home">Nieves Romano</a>
+      <nav aria-label="Main">
+        <a class="top-link" href="#about">About</a>
+        <a class="top-link" href="assets/nieves-romano-resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a class="mail" href="mailto:mromanol@chicagobooth.edu"><span>Email me</span></a>
+      </nav>
+    </header>
 
-  <main id="main">
-    <section class="intro wrap">
-      <h1>I work in strategy and operations, and I build products with AI.</h1>
-      <p>MBA at Chicago Booth. Previously at HSBC in Mexico City and Hong Kong, and at TikTok in New York.</p>
-    </section>
+    <!-- The project images start scattered here and fly down to the timeline on scroll. -->
+    <div class="show">
+      <section class="hero" id="home">
+        <h1>
+          <span class="sr">I work in strategy and operations, and I build products with AI.</span>
+          <span class="display" aria-hidden="true">
+            <span class="row"><span>I work in strategy</span></span>
+            <span class="row"><span>and operations, and I</span></span>
+            <span class="row"><span>build products with AI.</span></span>
+          </span>
+        </h1>
+        <p class="sub">MBA at Chicago Booth. Previously at HSBC in Mexico City and Hong Kong, and at TikTok in New York.</p>
+        <a class="cue" href="#ask">See my work</a>
+      </section>
 
-    <section class="explore wrap">
-      <!-- 1. The question. Each link's # matches the data-need values below. -->
-      <div class="ask" id="ask">
-        <h2>What are you looking for?</h2>
+      <section class="work" id="ask">
+        <h2 class="display"><span class="sr">What are you looking for?</span><span aria-hidden="true">What are you looking for?</span></h2>
+        <!-- Each link's # matches the data-need values below. -->
         <ul class="needs">
           <li><a href="#bizops" data-topic="a Chief of Staff or BizOps role">Chief of Staff and BizOps</a></li>
           <li><a href="#growth">Growth strategy</a></li>
@@ -46,147 +55,162 @@
           <li><a href="#risk">Risk and controls</a></li>
           <li><a href="#data">Data and analytics</a></li>
           <li><a href="#leadership">Team leadership</a></li>
-          <li class="needs-all"><a href="#all">Full timeline</a></li>
+          <li><a href="#all">Full timeline</a></li>
+          <li class="mark" aria-hidden="true"></li>
         </ul>
-      </div>
 
-      <!-- 2. The answer: the timeline, then a way to get in touch. -->
-      <div class="answer" id="answer">
-        <div class="legend">
-          <span class="k-work">Work</span><span class="k-project">Projects</span><span class="k-study">Studies</span>
-          <span class="tip">Select a line to see more</span>
-        </div>
+        <div class="stage" aria-hidden="true"></div>
 
-        <div class="timeline">
-          <div class="axis" aria-hidden="true">
-            <span style="--t:2015">2015</span><span style="--t:2017">2017</span><span style="--t:2019">2019</span><span style="--t:2021">2021</span><span style="--t:2023">2023</span><span style="--t:2025">2025</span><span style="--t:2027">2027</span>
-          </div>
-
-          <!--
-            Each entry: --s and --e are the start and end as decimal years.
-            data-kind: work, project or study.
-            Each .line is one short sentence. Its data-need says when it shows:
-            "all" is the full timeline, the others match the options above.
-          -->
-          <article class="entry" data-kind="project" id="book-library" style="--s:2026.93;--e:2027">
-            <h3><button type="button"><i class="bar"></i><span class="label"><b>Book Library</b> <span>Reading and notes app</span></span></button></h3>
-            <div class="panel"><div class="panel-in">
-              <p class="line" data-need="all ai">Your books on a shelf, with your notes and sourced facts. <a href="https://book-library-wbpb.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Try it: Book Library">Try it</a></p>
-            </div></div>
-          </article>
-
-          <article class="entry" data-kind="project" id="boothhacks" style="--s:2026.84;--e:2026.98">
-            <h3><button type="button"><i class="bar"></i><span class="label"><b>BoothHacks 2026</b> <span>Lead organizer</span></span></button></h3>
-            <div class="panel"><div class="panel-in">
+        <!--
+          Entries run oldest to newest. data-start and data-end are decimal years.
+          Each .line (and each number on a plate) says when it shows: "all" is the
+          full timeline, the others match the options above.
+        -->
+        <ol class="entries" aria-live="polite">
+          <li class="entry" id="tec" data-kind="study" data-start="2014.42" data-end="2019.42" data-when="2014 – 2019">
+            <figure class="slide plate" data-ratio="1.5" aria-hidden="true"><p data-need="all"><b>Puebla</b><span>Mexico</span></p></figure>
+            <div class="cap">
+              <h3><span>Tec de Monterrey</span></h3>
+              <p class="role">B.S. Industrial Engineering</p>
+              <p class="line" data-need="all">Summa cum laude.</p>
+            </div>
+          </li>
+          <li class="entry" id="mcgill" data-kind="study" data-start="2017.42" data-end="2018" data-when="2017">
+            <figure class="slide plate" data-ratio="1.5" aria-hidden="true"><p data-need="all"><b>Montreal</b><span>Canada</span></p></figure>
+            <div class="cap">
+              <h3><span>McGill University</span></h3>
+              <p class="role">Exchange and internship</p>
+              <p class="line" data-need="all">Helped Latin American businesses expand into Quebec.</p>
+            </div>
+          </li>
+          <li class="entry" id="hsbc-mexico" data-kind="work" data-start="2019.42" data-end="2021.83" data-when="2019 – 2021">
+            <figure class="slide plate" data-ratio="1.5" aria-hidden="true"><p data-need="all bizops operations"><b>9</b><span>months to launch</span></p><p data-need="growth"><b>$15M</b><span>in its first year</span></p><p data-need="ai data"><b>$4M</b><span>saved</span></p></figure>
+            <div class="cap">
+              <h3><span>HSBC Mexico</span></h3>
+              <p class="role">Operations Management Trainee</p>
+              <p class="line" data-need="all bizops operations">Launched a new legal entity in nine months.</p>
+              <p class="line" data-need="bizops growth">Planned a fiduciary relaunch that brought in $15M in its first year.</p>
+              <p class="line" data-need="ai data">An AI forecasting tool that saved $4M.</p>
+            </div>
+          </li>
+          <li class="entry" id="hsbc-hong-kong" data-kind="work" data-start="2021.83" data-end="2024.42" data-when="2021 – 2024">
+            <figure class="slide plate" data-ratio="1.5" data-hero="8.5,52,12" data-hero-small="40,26.5,7.5" aria-hidden="true"><span class="logo"><img src="assets/logos/hsbc.svg" width="316" height="85" alt="" draggable="false"></span><p data-need="all operations"><b>19</b><span>countries</span></p><p data-need="data"><b>19</b><span>markets</span></p><p data-need="bizops leadership"><b>3</b><span>countries, one team</span></p></figure>
+            <div class="cap">
+              <h3><span>HSBC Hong Kong</span></h3>
+              <p class="role">Business Management Senior Associate</p>
+              <p class="line" data-need="all operations">Moved 22 budget areas across 19 countries.</p>
+              <p class="line" data-need="operations">Found another $3M in budget that could move.</p>
+              <p class="line" data-need="data">A service dashboard used in 19 markets.</p>
+              <p class="line" data-need="bizops leadership">Led a team in three countries through a management change.</p>
+              <p class="line" data-need="leadership">Built a sponsorship network that raised female representation in senior roles by 7%.</p>
+            </div>
+          </li>
+          <li class="entry" id="hsbc-private-banking" data-kind="work" data-start="2024.42" data-end="2025.5" data-when="2024 – 2025">
+            <figure class="slide plate" data-ratio="1.5" aria-hidden="true"><p data-need="all bizops risk"><b>5 → 1</b><span>days of oversight</span></p></figure>
+            <div class="cap">
+              <h3><span>HSBC Private Banking</span></h3>
+              <p class="role">Business Risk and Controls Manager</p>
+              <p class="line" data-need="all bizops risk">Cut oversight time from five days to one.</p>
+              <p class="line" data-need="risk">Built a risk working group to close 10 overdue actions.</p>
+              <p class="line" data-need="risk">Resolved 165 auditor queries in a six-month payments audit.</p>
+            </div>
+          </li>
+          <li class="entry" id="booth" data-kind="study" data-start="2025.67" data-end="2027.5" data-when="2025 – 2027">
+            <figure class="slide plate" data-ratio="1.5" data-hero="91.5,54,12" data-hero-small="51,70,8" aria-hidden="true"><span class="logo"><img src="assets/logos/chicago-booth.svg" width="744" height="171" alt="" draggable="false"></span><p data-need="all data leadership"><b>Chicago</b><span>class of 2027</span></p></figure>
+            <div class="cap">
+              <h3><span>Chicago Booth</span></h3>
+              <p class="role">MBA</p>
+              <p class="line" data-need="all data">Applied AI and Business Analytics.</p>
+              <p class="line" data-need="leadership">Co-chair of the Booth Technology Group.</p>
+            </div>
+          </li>
+          <li class="entry" id="fair-rise" data-kind="project" data-start="2026.12" data-end="2026.2" data-when="Feb 2026">
+            <figure class="slide" data-ratio="1.500" data-hero="14,21,17" data-hero-small="19,17,10"><img src="assets/work/fair-rise.jpg" width="1200" height="800" alt="Fair Rise Bakery home page with a photo of the storefront" draggable="false"></figure>
+            <div class="cap">
+              <h3><span>Fair Rise Bakery</span></h3>
+              <p class="role">Brand and website concept</p>
+              <p class="line" data-need="all">A bakery built around fair chance hiring. <a href="https://nievesrl21.github.io/fair-rise-bakery/" target="_blank" rel="noopener noreferrer" aria-label="Visit: Fair Rise Bakery">Visit</a></p>
+            </div>
+          </li>
+          <li class="entry" id="tiktok" data-kind="work" data-start="2026.42" data-end="2026.67" data-when="Summer 2026">
+            <figure class="slide plate" data-ratio="1.5" aria-hidden="true"><p data-need="all growth"><b>New York</b><span>summer 2026</span></p></figure>
+            <div class="cap">
+              <h3><span>TikTok</span></h3>
+              <p class="role">Monetization Strategy &amp; Operations Intern</p>
+              <p class="line" data-need="all growth">Market sizing and growth targets for ad products.</p>
+              <p class="line" data-need="growth">A growth analysis of financial services advertisers, presented to the US head of sales.</p>
+            </div>
+          </li>
+          <li class="entry" id="landed" data-kind="project" data-start="2026.84" data-end="2026.98" data-when="2026">
+            <figure class="slide" data-ratio="1.500" data-hero="18,82,17" data-hero-small="22,80,10"><img src="assets/work/landed.jpg" width="1200" height="800" alt="Landed sign-in page" draggable="false"></figure>
+            <div class="cap">
+              <h3><span>Landed</span></h3>
+              <p class="role">Job search for students</p>
+              <p class="line" data-need="all ai">Ranks jobs by your chance of getting an interview. <a href="https://landed-prototype-phi.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Try it: Landed">Try it</a></p>
+            </div>
+          </li>
+          <li class="entry" id="slip" data-kind="project" data-start="2026.84" data-end="2026.98" data-when="2026">
+            <figure class="slide" data-ratio="0.781" data-hero="87,25,25" data-hero-small="87,19,14"><img src="assets/work/slip.jpg" width="900" height="1152" alt="Slip app asking for a photo of a pot" draggable="false"></figure>
+            <div class="cap">
+              <h3><span>Slip</span></h3>
+              <p class="role">Pottery coaching app</p>
+              <p class="line" data-need="all ai">Take a photo of a pot and learn how to make it. <a href="https://slip-mauve-eight.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Try it: Slip">Try it</a></p>
+            </div>
+          </li>
+          <li class="entry" id="boothhacks" data-kind="project" data-start="2026.84" data-end="2026.98" data-when="2026">
+            <figure class="slide" data-ratio="1.500" data-hero="47,12.5,13" data-hero-small="54,13,9"><img src="assets/work/boothhacks.jpg" width="1200" height="800" alt="BoothHacks site where teams register and submit projects" draggable="false"></figure>
+            <div class="cap">
+              <h3><span>BoothHacks 2026</span></h3>
+              <p class="role">Lead organizer</p>
               <p class="line" data-need="all bizops">I lead Booth's hackathon and built the sites it runs on. <a href="https://boothhacks-student.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit: BoothHacks 2026">Visit</a></p>
               <p class="line" data-need="ai">I built the sites that teams and judges use. <a href="https://boothhacks-student.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit: BoothHacks 2026">Visit</a></p>
               <p class="line" data-need="leadership">I lead a hackathon with over 130 participants. <a href="https://boothhacks-student.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit: BoothHacks 2026">Visit</a></p>
-            </div></div>
-          </article>
+            </div>
+          </li>
+          <li class="entry" id="book-library" data-kind="project" data-start="2026.93" data-end="2027" data-when="Dec 2026">
+            <figure class="slide" data-ratio="1.500" data-hero="82,83,21" data-hero-small="71,82,12"><img src="assets/work/book-library.jpg" width="1200" height="800" alt="Book Library welcome page on a lit walnut bookcase" draggable="false"></figure>
+            <div class="cap">
+              <h3><span>Book Library</span></h3>
+              <p class="role">Reading and notes app</p>
+              <p class="line" data-need="all ai">Your books on a shelf, with your notes and sourced facts. <a href="https://book-library-wbpb.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Try it: Book Library">Try it</a></p>
+            </div>
+          </li>
+        </ol>
 
-          <article class="entry" data-kind="project" id="slip" style="--s:2026.84;--e:2026.98">
-            <h3><button type="button"><i class="bar"></i><span class="label"><b>Slip</b> <span>Pottery coaching app</span></span></button></h3>
-            <div class="panel"><div class="panel-in">
-              <p class="line" data-need="all ai">Take a photo of a pot and learn how to make it. <a href="https://slip-mauve-eight.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Try it: Slip">Try it</a></p>
-            </div></div>
-          </article>
-
-          <article class="entry" data-kind="project" id="landed" style="--s:2026.84;--e:2026.98">
-            <h3><button type="button"><i class="bar"></i><span class="label"><b>Landed</b> <span>Job search for students</span></span></button></h3>
-            <div class="panel"><div class="panel-in">
-              <p class="line" data-need="all ai">Ranks jobs by your chance of getting an interview. <a href="https://landed-prototype-phi.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Try it: Landed">Try it</a></p>
-            </div></div>
-          </article>
-
-          <article class="entry" data-kind="work" id="tiktok" style="--s:2026.42;--e:2026.67">
-            <h3><button type="button"><i class="bar"></i><span class="label"><b>TikTok</b> <span>Monetization Strategy &amp; Operations Intern</span></span></button></h3>
-            <div class="panel"><div class="panel-in">
-              <p class="line" data-need="all growth">Market sizing and growth targets for ad products.</p>
-            </div></div>
-          </article>
-
-          <article class="entry" data-kind="project" id="fair-rise" style="--s:2026.12;--e:2026.2">
-            <h3><button type="button"><i class="bar"></i><span class="label"><b>Fair Rise Bakery</b> <span>Brand and website concept</span></span></button></h3>
-            <div class="panel"><div class="panel-in">
-              <p class="line" data-need="all">A bakery built around fair chance hiring. <a href="https://nievesrl21.github.io/fair-rise-bakery/" target="_blank" rel="noopener noreferrer" aria-label="Visit: Fair Rise Bakery">Visit</a></p>
-            </div></div>
-          </article>
-
-          <article class="entry" data-kind="study" id="booth" style="--s:2025.67;--e:2027.5">
-            <h3><button type="button"><i class="bar"></i><span class="label"><b>Chicago Booth</b> <span>MBA</span></span></button></h3>
-            <div class="panel"><div class="panel-in">
-              <p class="line" data-need="all data">Applied AI and Business Analytics.</p>
-            </div></div>
-          </article>
-
-          <article class="entry" data-kind="work" id="hsbc-private-banking" style="--s:2024.42;--e:2025.5">
-            <h3><button type="button"><i class="bar"></i><span class="label"><b>HSBC Private Banking</b> <span>Business Risk and Controls Manager</span></span></button></h3>
-            <div class="panel"><div class="panel-in">
-              <p class="line" data-need="all bizops risk">Cut oversight time from five days to one.</p>
-            </div></div>
-          </article>
-
-          <article class="entry" data-kind="work" id="hsbc-hong-kong" style="--s:2021.83;--e:2024.42">
-            <h3><button type="button"><i class="bar"></i><span class="label"><b>HSBC Hong Kong</b> <span>Business Management Senior Associate</span></span></button></h3>
-            <div class="panel"><div class="panel-in">
-              <p class="line" data-need="all operations">Moved 22 budget areas across 19 countries.</p>
-              <p class="line" data-need="data">A service dashboard used in 19 markets.</p>
-              <p class="line" data-need="bizops leadership">Led a team in three countries through a management change.</p>
-            </div></div>
-          </article>
-
-          <article class="entry" data-kind="work" data-side="right" id="hsbc-mexico" style="--s:2019.42;--e:2021.83">
-            <h3><button type="button"><i class="bar"></i><span class="label"><b>HSBC Mexico</b> <span>Operations Management Trainee</span></span></button></h3>
-            <div class="panel"><div class="panel-in">
-              <p class="line" data-need="all bizops operations">Launched a new legal entity in nine months.</p>
-              <p class="line" data-need="growth">A relaunch that brought in $15M in its first year.</p>
-              <p class="line" data-need="ai data">An AI forecasting tool that saved $4M.</p>
-            </div></div>
-          </article>
-
-          <article class="entry" data-kind="study" data-side="right" id="mcgill" style="--s:2017.42;--e:2018">
-            <h3><button type="button"><i class="bar"></i><span class="label"><b>McGill University</b> <span>Exchange and internship</span></span></button></h3>
-            <div class="panel"><div class="panel-in">
-              <p class="line" data-need="all">Helped Latin American businesses expand into Quebec.</p>
-            </div></div>
-          </article>
-
-          <article class="entry" data-kind="study" data-side="right" id="tec" style="--s:2014.42;--e:2019.42">
-            <h3><button type="button"><i class="bar"></i><span class="label"><b>Tec de Monterrey</b> <span>B.S. Industrial Engineering</span></span></button></h3>
-            <div class="panel"><div class="panel-in">
-              <p class="line" data-need="all">Summa cum laude.</p>
-            </div></div>
-          </article>
+        <div class="controls">
+          <button class="prev" type="button"><span aria-hidden="true">←</span> Earlier</button>
+          <button class="next" type="button">Later <span aria-hidden="true">→</span></button>
         </div>
+        <div class="ruler"></div>
+      </section>
+    </div>
 
-        <p class="after" aria-live="polite"><a class="mail" href="mailto:mromanol@chicagobooth.edu">Email me</a> <a class="to-ask" href="#ask">Choose something else</a></p>
-      </div>
-    </section>
-
-    <section class="plain wrap" id="about">
+    <section class="about" id="about">
       <h2>About</h2>
-      <div>
-        <p class="lede">I'm an industrial engineer who spent six years at HSBC, across operations, risk and private banking. Most of my work sat between teams: launching a new legal entity, relaunching a product, moving budgets across 19 countries.</p>
-        <dl>
-          <div><dt>How I work</dt><dd>I find where a process breaks, fix it with the people who run it, and build the tool if there isn't one. That's how oversight time at HSBC went from five days to one, and how Booth's hackathon got its own judging site.</dd></div>
-          <div><dt>What's next</dt><dd>I graduate in June 2027 and I'm looking for BizOps or Chief of Staff roles, in fintech or at an early-stage company.</dd></div>
-          <div><dt>Also</dt><dd>I speak Spanish and English, plus conversational French, German and Italian. I dive, race dragon boats and make pottery.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="plain wrap" id="contact">
-      <h2>Contact</h2>
-      <div>
-        <p class="lede">Tell me what you're working on.<br><a href="mailto:mromanol@chicagobooth.edu">mromanol@chicagobooth.edu</a></p>
-        <p class="links">
-          <a href="https://www.linkedin.com/in/nieves-romano/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="https://github.com/nievesrl21" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="assets/nieves-romano-resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
-        </p>
-      </div>
+      <figure class="portrait"><img src="assets/nieves-romano.jpg" width="1000" height="1250" alt="Nieves Romano" loading="lazy"></figure>
+      <p class="statement display">I'm an industrial engineer who spent six years at HSBC, across operations, risk and private banking. Most of my work sat between teams: launching a new legal entity, relaunching a product, moving budgets across 19 countries.</p>
+      <dl>
+        <div><dt>How I work</dt><dd>I find where a process breaks, fix it with the people who run it, and build the tool if there isn't one. That's how oversight time at HSBC went from five days to one, and how Booth's hackathon got its own judging site.</dd></div>
+        <div><dt>What's next</dt><dd>I graduate in June 2027 and I'm looking for BizOps or Chief of Staff roles, in fintech or at an early-stage company.</dd></div>
+        <div><dt>Also</dt><dd>I speak Spanish and English, plus conversational French, German and Italian. I dive, race dragon boats and make pottery.</dd></div>
+      </dl>
     </section>
   </main>
+
+  <footer class="end" id="contact">
+    <div class="end-top">
+      <div>
+        <h2 class="display">Let's talk about how we can work together.</h2>
+        <a class="end-mail" href="mailto:mromanol@chicagobooth.edu">mromanol@chicagobooth.edu</a>
+      </div>
+      <p class="end-links">
+        <a href="https://www.linkedin.com/in/nieves-romano/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/nievesrl21" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="assets/nieves-romano-resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </p>
+    </div>
+    <p class="wordmark display" aria-hidden="true"><span style="--n:0">N</span><span style="--n:1">i</span><span style="--n:2">e</span><span style="--n:3">v</span><span style="--n:4">e</span><span style="--n:5">s</span><span style="--n:6">&nbsp;</span><span style="--n:7">R</span><span style="--n:8">o</span><span style="--n:9">m</span><span style="--n:10">a</span><span style="--n:11">n</span><span style="--n:12">o</span></p>
+  </footer>
 
   <script src="script.js"></script>
 </body>
